@@ -20,7 +20,5 @@ This repository contains my personal implementation of a fully functioning HTTP/
 ## Tools
 
 - Language: Go (1.24+)
-- Standard Libraries: `net`, `bufio`, `strings`, etc.
+- Standard Libraries: `net`, `bufio`, `strings`
 - Tooling: Git, Shell, Codecrafters CI
-
-
